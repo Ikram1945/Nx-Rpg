@@ -39,7 +39,7 @@ public class MainActivity extends AndroidApplication {
         config.useImmersiveMode = true;
         config.useAccelerometer = false;
         config.useCompass = false;
-        initialize(new SpaceWarGame(), config);
+        initialize(new NarsenGame(), config); // NARSEN-LITE v1
     }
 
     private void pasangPenangkapError() {
@@ -51,7 +51,7 @@ public class MainActivity extends AndroidApplication {
                 try {
                     StringWriter sw = new StringWriter();
                     error.printStackTrace(new PrintWriter(sw));
-                    String teks = "Space War - laporan error\n\n" + sw.toString();
+                    String teks = "Narsen Lite - laporan error\n\n" + sw.toString();
                     FileOutputStream fos = openFileOutput(CRASH_FILE, MODE_PRIVATE);
                     try {
                         fos.write(teks.getBytes("UTF-8"));
